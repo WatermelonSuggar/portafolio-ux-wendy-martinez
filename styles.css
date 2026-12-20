@@ -699,3 +699,33 @@ html{scroll-behavior:auto}
 @media(max-width:780px){.project:not(.featured) .thumb{height:240px}}
 /* Tarjetas destacadas: la división imagen/texto coincide con el centro de la cuadrícula */
 @media(min-width:781px){.project.featured{grid-template-columns:calc(50% - var(--grid-gap,18px)/2) minmax(0,1fr)}}
+/* Legibilidad: textos de apoyo nunca por debajo de 14px */
+.case-content figcaption,.case-content .proof figcaption,.innovation-journey figcaption{font-size:.9rem;line-height:1.5}
+.hub-cover figcaption{font-size:.875rem}
+.case-content .note{font-size:1rem;line-height:1.55}
+.small-label{font-size:.875rem!important}
+.caption{font-size:.9375rem!important}
+.innovation-text small{font-size:.875rem}
+.tags li{font-size:.875rem}
+.case-facts dt{font-size:.875rem}
+/* Biker: mapa de momentos del viaje en HTML */
+.bj{margin:22px 0}
+.bj-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:s}
+.bj-stage{position:relative;background:#fff;border:1px solid color-mix(in srgb,var(--c),white 70%);border-top:5px solid var(--c);border-radius:14px;padding:16px 16px 14px}
+.bj-stage:not(:last-child)::after{content:"→";position:absolute;right:-12px;top:22px;width:12px;text-align:center;color:#7a8a70;font-weight:700}
+.bj-step{display:block;font-size:.875rem;font-weight:750;color:color-mix(in srgb,var(--c),black 35%)}
+.bj-stage h3{font-size:1.25rem;margin:4px 0 6px;color:var(--project-ink)}
+.bj-when{font-size:.9rem;line-height:1.45;color:#5b5660;margin:0 0 10px}
+.bj-stage ul{margin:0;padding-left:18px}
+.bj-stage li{font-size:.95rem;line-height:1.45;margin:0 0 6px;color:#2f2b33}
+.bj figcaption{margin-top:12px}
+.bj-original{margin-left:6px;font-weight:700;color:var(--project-accent)}
+.bj-sketch{max-width:560px}
+@media(max-width:900px){.bj-track{grid-template-columns:repeat(2,minmax(0,1fr))}.bj-stage::after{display:none}}
+@media(max-width:520px){.bj-track{grid-template-columns:1fr}}
+.case-content a.bj-original{display:inline;margin-left:6px}
+.bj-original img{display:none!important}
+.project-copy .meta,.meta{font-size:.875rem}
+.state,.pillar-status{font-size:.8125rem}
+.blueprint-step dt{font-size:.875rem}
+.contact-direct span{font-size:.875rem}
